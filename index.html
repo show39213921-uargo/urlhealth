@@ -318,6 +318,48 @@
     }
     .footer-nav a:hover { text-decoration: underline; color: var(--accent); background: rgba(107, 90, 205, 0.1); }
 
+    /* Footer – Google Play QR (연보라 테마) */
+    .footer-qr {
+      margin-top: 2.5rem;
+      padding: 2rem 1.5rem;
+      background: linear-gradient(145deg, rgba(255,255,255,0.7) 0%, rgba(230,230,250,0.5) 50%, rgba(237,237,252,0.6) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(155, 114, 207, 0.35);
+      border-radius: 24px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      box-shadow: 0 8px 32px rgba(155, 114, 207, 0.12), inset 0 1px 0 rgba(255,255,255,0.8);
+    }
+    .footer-qr-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .footer-qr-box {
+      padding: 14px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(155, 114, 207, 0.15);
+      border: 2px solid rgba(155, 114, 207, 0.2);
+    }
+    .footer-qr-box img {
+      display: block;
+      width: 140px;
+      height: 140px;
+      border-radius: 8px;
+    }
+    .footer-qr-caption {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
     @media (max-width: 600px) {
       .hero { min-height: 60vh; padding: 2rem 1rem 3rem; }
       .hero-logo { width: 120px; height: 120px; }
@@ -415,6 +457,15 @@
         <a href="terms.html">이용약관</a>
         <a href="delete-account.html">계정 삭제 요청</a>
       </nav>
+      <div class="footer-qr" aria-labelledby="footer-qr-title">
+        <p id="footer-qr-title" class="footer-qr-title">📱 QR로 Google Play에서 앱 받기</p>
+        <a href="https://play.google.com/store/apps/details?id=com.dreamshare.uragoai" target="_blank" rel="noopener noreferrer" aria-label="Google Play에서 Dreamshare 앱 다운로드">
+          <div class="footer-qr-box">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&amp;data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.dreamshare.uragoai&amp;color=9B72CF&amp;bgcolor=FFFFFF&amp;margin=0" width="140" height="140" alt="Google Play 스토어 연결 QR 코드" decoding="async">
+          </div>
+        </a>
+        <p class="footer-qr-caption">스마트폰 카메라로 QR을 스캔하면<br>Google Play에서 Dreamshare를 설치할 수 있어요.</p>
+      </div>
     </footer>
   </main>
 </body>
